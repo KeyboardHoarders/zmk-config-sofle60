@@ -1,0 +1,21 @@
+# Re-renders keymap-drawer/sofle.svg whenever the keymap changes.
+# Uses keymap-drawer, the same tool behind https://keymap-drawer.streamlit.app/
+name: Draw ZMK keymaps
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/*.keymap"
+      - "config/*.dtsi"
+      - "keymap_drawer.config.yaml"
+
+jobs:
+  draw:
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    permissions:
+      contents: write
+    with:
+      keymap_patterns: "config/*.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      output_folder: "keymap-drawer"
+      commit_message: "Update keymap drawing [skip ci]"

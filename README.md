@@ -13,6 +13,11 @@ keyboard-hoarders.com and keyboardhoarders.etsy.com
 ## Customize keymap guide:
 [keyboardhoarders.com/guides](https://keyboard-hoarders.com/pages/guides-1)
 
+## Current keymap
+This drawing is regenerated automatically by [keymap-drawer](https://github.com/caksoylar/keymap-drawer) whenever `config/sofle.keymap` changes.
+
+![Current keymap](keymap-drawer/sofle.svg)
+
 
 <img width="5328" height="4000" alt="main" src="https://github.com/user-attachments/assets/e5e5167a-6bfb-467e-8826-21596aeaf5d8" />
 

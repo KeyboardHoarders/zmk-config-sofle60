@@ -1,0 +1,15 @@
+# Config for keymap-drawer (https://github.com/caksoylar/keymap-drawer)
+# Used by .github/workflows/draw-keymaps.yml to render keymap-drawer/sofle.svg
+parse_config:
+  raw_binding_map:
+    "&mkp LCLK": "L Click"
+    "&mkp RCLK": "R Click"
+    "&mkp MCLK": "M Click"
+    "&mmv MOVE_UP": "Mouse ↑"
+    "&mmv MOVE_DOWN": "Mouse ↓"
+    "&mmv MOVE_LEFT": "Mouse ←"
+    "&mmv MOVE_RIGHT": "Mouse →"
+    "&msc SCRL_UP": "Scroll ↑"
+    "&msc SCRL_DOWN": "Scroll ↓"
+    "&studio_unlock": "Studio Unlock"
+    "&caps_word": "Caps Word"
